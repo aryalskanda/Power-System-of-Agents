@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="pyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#FFD43B"/>
+<stop offset="100%" stop-color="#306998"/>
+</linearGradient>
+</defs>
+<!-- Robotic‐medieval helmet in Python colors -->
+<path
+    d="M32 12
+       C20 12 12 24 12 36
+       L12 44
+       C12 46 14 48 16 48
+       L48 48
+       C50 48 52 46 52 44
+       L52 36
+       C52 24 44 12 32 12
+       Z"
+    fill="url(#pyGrad)"
+    stroke="#FFFFFF"
+    stroke-width="2"
+  />
+<!-- Snake‐eye visor -->
+<ellipse cx="22" cy="30" rx="6" ry="3" transform="rotate(-20,22,30)" fill="#FFFFFF"/>
+<ellipse cx="42" cy="30" rx="6" ry="3" transform="rotate(20,42,30)" fill="#FFFFFF"/>
+<!-- Antenna (robotic agent) -->
+<line x1="44" y1="18" x2="54" y2="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="54" cy="10" r="2" fill="#FFFFFF"/>
+<!-- "PY" label -->
+<text x="32" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#306998">
+    PY
+</text>
+</svg>

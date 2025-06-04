@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="explGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#00BCD4"/>
+<stop offset="100%" stop-color="#8BC34A"/>
+</linearGradient>
+</defs>
+<!-- Robotic‐medieval helmet -->
+<path
+    d="M32 12
+       C20 12 12 24 12 36
+       L12 44
+       C12 46 14 48 16 48
+       L48 48
+       C50 48 52 46 52 44
+       L52 36
+       C52 24 44 12 32 12
+       Z"
+    fill="url(#explGrad)"
+    stroke="#FFF"
+    stroke-width="2"
+  />
+<!-- Visor slit -->
+<rect x="16" y="28" width="32" height="6" fill="#FFF" rx="1"/>
+<!-- Speech bubbles (explanation) -->
+<g fill="#FFF" transform="translate(32,36)">
+<!-- Back bubble -->
+<rect x="-12" y="-8" width="20" height="12" rx="2"/>
+<polygon points="2,4 6,4 2,8" />
+<!-- Front bubble -->
+<rect x="-4" y="-14" width="18" height="10" rx="2"/>
+<polygon points="2,-4 6,-4 2,0" />
+</g>
+<!-- Antenna -->
+<line x1="44" y1="18" x2="54" y2="10" stroke="#FFF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="54" cy="10" r="2" fill="#FFF"/>
+<!-- EXP label -->
+<text x="32" y="62" text-anchor="middle" font-family="Arial, sans-serif"
+        font-size="14" font-weight="bold" fill="#8BC34A">
+    EXP
+</text>
+</svg>
