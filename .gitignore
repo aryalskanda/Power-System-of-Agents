@@ -1,1 +1,11 @@
 .env
+__pycache__/
+experiments/results/runs_MOCK.jsonl
+.venv/
+experiments/results/autorun.log
+experiments/results/.autorun.lock/
+experiments/results/.cooldown
+experiments/results/DONE
+experiments/results/runs_old_*.jsonl
+experiments/results/.alerted_*
+experiments/results/.stalled
