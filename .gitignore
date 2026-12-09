@@ -9,3 +9,7 @@ experiments/results/DONE
 experiments/results/runs_old_*.jsonl
 experiments/results/.alerted_*
 experiments/results/.stalled
+
+# paper sources (kept locally / on Overleaf)
+skanda.tex
+/results/
